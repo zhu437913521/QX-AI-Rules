@@ -1,34 +1,32 @@
 
-# QX-AI-Rules
-# Advertising Block V1.0
+# ==================================================
+# QX-AI-Rules - Advertising
+# 广告与追踪域名拦截
+# ==================================================
 
 # Google Ads
-host-suffix,doubleclick.net
-host-suffix,googlesyndication.com
-host-suffix,googleadservices.com
-host-suffix,adservice.google.com
+host-suffix, doubleclick.net, reject
+host-suffix, googlesyndication.com, reject
+host-suffix, googleadservices.com, reject
+host-suffix, pagead2.googlesyndication.com, reject
 
-# Advertising Networks
-host-suffix,adnxs.com
-host-suffix,adsrvr.org
-host-suffix,advertising.com
-host-suffix,adform.net
-host-suffix,criteo.com
-host-suffix,criteo.net
+# Advertising networks
+host-suffix, appnexus.com, reject
+host-suffix, criteo.com, reject
+host-suffix, taboola.com, reject
+host-suffix, outbrain.com, reject
+host-suffix, advertising.com, reject
+
+# Mobile advertising
+host-suffix, applovin.com, reject
+host-suffix, unityads.unity3d.com, reject
+host-suffix, ironsrc.com, reject
+host-suffix, vungle.com, reject
+host-suffix, chartboost.com, reject
 
 # Tracking
-host-suffix,scorecardresearch.com
-host-suffix,quantserve.com
-host-suffix,hotjar.com
-host-suffix,app-measurement.com
-
-# Mobile Advertising
-host-suffix,applovin.com
-host-suffix,unityads.unity3d.com
-host-suffix,ironsrc.com
-host-suffix,vungle.com
-
-# Analytics Advertising
-host-suffix,taboola.com
-host-suffix,outbrain.com
-host-suffix,mopub.com
+host-suffix, branch.io, reject
+host-suffix, adjust.com, reject
+host-suffix, app-measurement.com, reject
+host-suffix, analytics.google.com, reject
+host-suffix, google-analytics.com, reject
