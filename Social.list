@@ -1,56 +1,48 @@
 
-# QX-AI-Rules
-# Social Media Proxy V1.0
+# ==================================================
+# QX-AI-Rules - Social
+# 社交平台：PROXY
+# ==================================================
 
 # X / Twitter
-host-suffix,x.com
-host-suffix,twitter.com
-host-suffix,twimg.com
-host-suffix,t.co
+host-suffix, x.com, PROXY
+host-suffix, twitter.com, PROXY
+host-suffix, twimg.com, PROXY
+host-suffix, t.co, PROXY
 
-# Instagram
-host-suffix,instagram.com
-host-suffix,cdninstagram.com
-
-# Facebook
-host-suffix,facebook.com
-host-suffix,fb.com
-host-suffix,fbcdn.net
-host-suffix,fbsbx.com
+# Instagram / Facebook
+host-suffix, instagram.com, PROXY
+host-suffix, cdninstagram.com, PROXY
+host-suffix, facebook.com, PROXY
+host-suffix, facebook.net, PROXY
+host-suffix, fbcdn.net, PROXY
 
 # Threads
-host-suffix,threads.net
+host-suffix, threads.net, PROXY
 
 # Telegram
-host-suffix,telegram.org
-host-suffix,t.me
-host-suffix,telegra.ph
-host-suffix,telesco.pe
+host-suffix, telegram.org, PROXY
+host-suffix, t.me, PROXY
+host-suffix, telegram.me, PROXY
+host-suffix, telegra.ph, PROXY
 
 # WhatsApp
-host-suffix,whatsapp.com
-host-suffix,whatsapp.net
+host-suffix, whatsapp.com, PROXY
+host-suffix, whatsapp.net, PROXY
 
 # Discord
-host-suffix,discord.com
-host-suffix,discord.gg
-host-suffix,discordapp.com
-host-suffix,discordapp.net
+host-suffix, discord.com, PROXY
+host-suffix, discord.gg, PROXY
+host-suffix, discordapp.com, PROXY
+host-suffix, discordapp.net, PROXY
 
 # Reddit
-host-suffix,reddit.com
-host-suffix,redd.it
-host-suffix,redditmedia.com
-host-suffix,redditstatic.com
+host-suffix, reddit.com, PROXY
+host-suffix, redditmedia.com, PROXY
+host-suffix, redd.it, PROXY
 
-# Snapchat
-host-suffix,snapchat.com
-host-suffix,sc-cdn.net
-
-# Pinterest
-host-suffix,pinterest.com
-host-suffix,pinimg.com
-
-# LinkedIn
-host-suffix,linkedin.com
-host-suffix,licdn.com
+# Other social platforms
+host-suffix, snapchat.com, PROXY
+host-suffix, pinterest.com, PROXY
+host-suffix, linkedin.com, PROXY
+host-suffix, tumblr.com, PROXY
