@@ -1,25 +1,23 @@
-# ==================================================
-# QX-AI-Rules - AI
-# AI 服务统一走代理
-# ==================================================
+# QX AI Rules
+# AI independent policy
 
 # OpenAI / ChatGPT
-host-suffix, openai.com, proxy
-host-suffix, chatgpt.com, proxy
-host-suffix, oaistatic.com, proxy
-host-suffix, oaiusercontent.com, proxy
+host-suffix, openai.com, ai
+host-suffix, chatgpt.com, ai
+host-suffix, oaistatic.com, ai
+host-suffix, oaiusercontent.com, ai
 
 # Claude
-host-suffix, claude.ai, proxy
-host-suffix, anthropic.com, proxy
+host-suffix, claude.ai, ai
+host-suffix, anthropic.com, ai
 
 # Gemini
-host-suffix, gemini.google.com, proxy
-host-suffix, ai.google.dev, proxy
-host-suffix, deepmind.google, proxy
+host-suffix, gemini.google.com, ai
+host-suffix, ai.google.dev, ai
+host-suffix, deepmind.google, ai
 
 # Perplexity
-host-suffix, perplexity.ai, proxy
+host-suffix, perplexity.ai, ai
 
-# Microsoft Copilot
-host-suffix, copilot.microsoft.com, proxy
+# Copilot
+host-suffix, copilot.microsoft.com, ai
