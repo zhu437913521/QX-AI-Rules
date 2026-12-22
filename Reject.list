@@ -1,77 +1,38 @@
 # ==================================================
 # QX-AI-Rules - Reject
-# 广告 / 跟踪 / 统计域名拦截
+# 广告 / 跟踪 / 遥测拦截
 # ==================================================
 
-# 常见广告平台
+# Google tracking
+host-suffix, google-analytics.com, reject
+host-suffix, analytics.google.com, reject
+host-suffix, googletagmanager.com, reject
 host-suffix, doubleclick.net, reject
 host-suffix, googlesyndication.com, reject
 host-suffix, googleadservices.com, reject
-host-suffix, google-analytics.com, reject
-host-suffix, googletagmanager.com, reject
-host-suffix, google-analytics.com, reject
-host-suffix, adsystem.com, reject
-host-suffix, adservice.google.com, reject
 
-# 广告联盟
-host-suffix, adcolony.com, reject
-host-suffix, appier.net, reject
-host-suffix, appier.com, reject
-host-suffix, mobvista.com, reject
-host-suffix, inmobi.com, reject
-host-suffix, unityads.unity3d.com, reject
-host-suffix, ironsrc.com, reject
-host-suffix, applovin.com, reject
-host-suffix, vungle.com, reject
-host-suffix, chartboost.com, reject
+# Advertising
+host-suffix, adnxs.com, reject
+host-suffix, adsrvr.org, reject
+host-suffix, criteo.com, reject
+host-suffix, taboola.com, reject
+host-suffix, outbrain.com, reject
 
-# 数据统计与追踪
-host-suffix, scorecardresearch.com, reject
-host-suffix, omtrdc.net, reject
-host-suffix, demdex.net, reject
-host-suffix, hotjar.com, reject
+# Tracking services
 host-suffix, segment.io, reject
-host-suffix, segment.com, reject
-host-suffix, mixpanel.com, reject
 host-suffix, amplitude.com, reject
-host-suffix, adjust.com, reject
-host-suffix, app-measurement.com, reject
-host-suffix, branch.io, reject
+host-suffix, mixpanel.com, reject
+host-suffix, hotjar.com, reject
+host-suffix, scorecardresearch.com, reject
+
+# Mobile tracking
 host-suffix, appsflyer.com, reject
-host-suffix, bugly.qq.com, reject
+host-suffix, adjust.com, reject
+host-suffix, branch.io, reject
+host-suffix, app-measurement.com, reject
 
-# 常见广告与推广域名
-host-suffix, ad.com, reject
-host-suffix, ads.com, reject
-host-suffix, adserver.com, reject
-host-suffix, adtech.com, reject
-host-suffix, adnetwork.com, reject
-host-suffix, advertising.com, reject
-host-suffix, popads.net, reject
-host-suffix, popcash.net, reject
-host-suffix, propellerads.com, reject
-host-suffix, exoclick.com, reject
-host-suffix, trafficjunky.net, reject
-
-# 国内广告与统计
-host-suffix, tanx.com, reject
-host-suffix, alimama.com, reject
-host-suffix, umeng.com, reject
-host-suffix, umengcloud.com, reject
-host-suffix, cnzz.com, reject
-host-suffix, 友盟.com, reject
-host-suffix, miaozhen.com, reject
-host-suffix, admaster.com.cn, reject
-host-suffix, talkingdata.com, reject
-host-suffix, growingio.com, reject
-host-suffix, sensorsdata.cn, reject
-
-# 常见广告 SDK
-host-suffix, pangolin-sdk-toutiao.com, reject
-host-suffix, gdt.qq.com, reject
-host-suffix, e.qq.com, reject
-host-suffix, union.baidu.com, reject
-host-suffix, cpro.baidu.com, reject
-host-suffix, pos.baidu.com, reject
-host-suffix, s.youku.com, reject
-host-suffix, stat.youku.com, reject
+# Telemetry
+host-suffix, bugsnag.com, reject
+host-suffix, datadoghq.com, reject
+host-suffix, newrelic.com, reject
+host-suffix, sentry.io, reject
