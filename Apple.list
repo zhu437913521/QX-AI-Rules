@@ -1,0 +1,18 @@
+
+# QX-AI-Rules
+# Apple Services DIRECT
+
+host-suffix,apple.com
+host-suffix,icloud.com
+host-suffix,icloud-content.com
+host-suffix,apple-cloudkit.com
+host-suffix,apple-dns.net
+host-suffix,mzstatic.com
+host-suffix,itunes.com
+host-suffix,itunes.apple.com
+host-suffix,apps.apple.com
+host-suffix,push.apple.com
+host-suffix,apple.news
+host-suffix,cdn-apple.com
+host-suffix,icloud.com.cn
+host-suffix,apple.com.cn
