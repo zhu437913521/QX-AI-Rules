@@ -1,37 +1,24 @@
-# ==================================================
 # QX-AI-Rules - Reject
-# 广告 / 跟踪 / 遥测拦截
-# ==================================================
+# Privacy / Advertising / Tracking
 
-# Google tracking
 host-suffix, google-analytics.com, reject
 host-suffix, analytics.google.com, reject
 host-suffix, googletagmanager.com, reject
+host-suffix, segment.io, reject
+host-suffix, amplitude.com, reject
+host-suffix, mixpanel.com, reject
 host-suffix, doubleclick.net, reject
 host-suffix, googlesyndication.com, reject
 host-suffix, googleadservices.com, reject
-
-# Advertising
 host-suffix, adnxs.com, reject
 host-suffix, adsrvr.org, reject
 host-suffix, criteo.com, reject
 host-suffix, taboola.com, reject
 host-suffix, outbrain.com, reject
-
-# Tracking services
-host-suffix, segment.io, reject
-host-suffix, amplitude.com, reject
-host-suffix, mixpanel.com, reject
-host-suffix, hotjar.com, reject
-host-suffix, scorecardresearch.com, reject
-
-# Mobile tracking
 host-suffix, appsflyer.com, reject
 host-suffix, adjust.com, reject
 host-suffix, branch.io, reject
 host-suffix, app-measurement.com, reject
-
-# Telemetry
 host-suffix, bugsnag.com, reject
 host-suffix, datadoghq.com, reject
 host-suffix, newrelic.com, reject
