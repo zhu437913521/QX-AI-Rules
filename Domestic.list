@@ -1,0 +1,77 @@
+
+# QX-AI-Rules
+# China Mainland DIRECT
+
+# Chinese search and portals
+host-suffix,baidu.com
+host-suffix,sogou.com
+host-suffix,so.com
+host-suffix,360.cn
+host-suffix,zhihu.com
+host-suffix,douban.com
+host-suffix,weibo.com
+
+# Tencent
+host-suffix,weixin.qq.com
+host-suffix,wechat.com
+host-suffix,qq.com
+host-suffix,qpic.cn
+host-suffix,qlogo.cn
+host-suffix,tenpay.com
+host-suffix,gtimg.com
+host-suffix,myqcloud.com
+
+# Alibaba
+host-suffix,taobao.com
+host-suffix,tmall.com
+host-suffix,alipay.com
+host-suffix,alibaba.com
+host-suffix,alicdn.com
+host-suffix,aliyun.com
+host-suffix,1688.com
+
+# JD
+host-suffix,jd.com
+host-suffix,jd.hk
+host-suffix,360buyimg.com
+host-suffix,jcloud.com
+
+# Pinduoduo
+host-suffix,pinduoduo.com
+host-suffix,yangkeduo.com
+
+# Xiaomi
+host-suffix,mi.com
+host-suffix,xiaomi.com
+host-suffix,miui.com
+
+# ByteDance
+host-suffix,douyin.com
+host-suffix,iesdouyin.com
+host-suffix,bytedance.com
+host-suffix,snssdk.com
+host-suffix,toutiao.com
+
+# Chinese video
+host-suffix,bilibili.com
+host-suffix,bilivideo.com
+host-suffix,youku.com
+host-suffix,iqiyi.com
+host-suffix,qiyi.com
+host-suffix,mgtv.com
+host-suffix,letv.com
+
+# Shopping and services
+host-suffix,dewu.com
+host-suffix,meituan.com
+host-suffix,dianping.com
+host-suffix,ele.me
+host-suffix,suning.com
+host-suffix,gome.com.cn
+
+# Chinese payment
+host-suffix,unionpay.com
+host-suffix,95516.com
+host-suffix,icbc.com.cn
+host-suffix,ccb.com
+host-suffix,abchina.com
