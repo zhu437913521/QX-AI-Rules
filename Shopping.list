@@ -1,56 +1,30 @@
+# ==================================================
+# QX-AI-Rules - Shopping
+# 购物平台：DIRECT
+# ==================================================
 
-# QX-AI-Rules
-# Shopping and E-commerce DIRECT V1.0
+# China shopping
+host-suffix, taobao.com, direct
+host-suffix, tmall.com, direct
+host-suffix, alipay.com, direct
+host-suffix, 1688.com, direct
+host-suffix, jd.com, direct
+host-suffix, 360buy.com, direct
+host-suffix, pinduoduo.com, direct
+host-suffix, yangkeduo.com, direct
+host-suffix, dewu.com, direct
+host-suffix, poizon.com, direct
+host-suffix, vip.com, direct
+host-suffix, suning.com, direct
+host-suffix, smzdm.com, direct
+host-suffix, meituan.com, direct
 
-# Taobao / Tmall
-host-suffix,taobao.com
-host-suffix,tmall.com
-host-suffix,tbcdn.cn
-host-suffix,alicdn.com
-host-suffix,alibaba.com
-
-# Alipay
-host-suffix,alipay.com
-host-suffix,alipayobjects.com
-
-# JD
-host-suffix,jd.com
-host-suffix,jd.hk
-host-suffix,360buyimg.com
-host-suffix,jcloud.com
-
-# Pinduoduo
-host-suffix,pinduoduo.com
-host-suffix,yangkeduo.com
-
-# Dewu
-host-suffix,dewu.com
-host-suffix,poizon.com
-
-# Suning / Gome
-host-suffix,suning.com
-host-suffix,suning.cn
-host-suffix,gome.com.cn
-
-# Meituan
-host-suffix,meituan.com
-host-suffix,dianping.com
-
-# Amazon
-host-suffix,amazon.com
-host-suffix,amazonaws.com
-host-suffix,amazon.co.jp
-host-suffix,amazon.co.uk
-
-# eBay
-host-suffix,ebay.com
-host-suffix,ebaystatic.com
-
-# Shopee
-host-suffix,shopee.com
-host-suffix,shopee.tw
-host-suffix,shopee.cn
-
-# Lazada
-host-suffix,lazada.com
-host-suffix,lazada.sg
+# International shopping
+host-suffix, amazon.com, proxy
+host-suffix, amazon.co.jp, proxy
+host-suffix, ebay.com, proxy
+host-suffix, etsy.com, proxy
+host-suffix, shopee.com, proxy
+host-suffix, lazada.com, proxy
+host-suffix, aliexpress.com, proxy
+host-suffix, temu.com, proxy
