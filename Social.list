@@ -1,0 +1,56 @@
+
+# QX-AI-Rules
+# Social Media Proxy V1.0
+
+# X / Twitter
+host-suffix,x.com
+host-suffix,twitter.com
+host-suffix,twimg.com
+host-suffix,t.co
+
+# Instagram
+host-suffix,instagram.com
+host-suffix,cdninstagram.com
+
+# Facebook
+host-suffix,facebook.com
+host-suffix,fb.com
+host-suffix,fbcdn.net
+host-suffix,fbsbx.com
+
+# Threads
+host-suffix,threads.net
+
+# Telegram
+host-suffix,telegram.org
+host-suffix,t.me
+host-suffix,telegra.ph
+host-suffix,telesco.pe
+
+# WhatsApp
+host-suffix,whatsapp.com
+host-suffix,whatsapp.net
+
+# Discord
+host-suffix,discord.com
+host-suffix,discord.gg
+host-suffix,discordapp.com
+host-suffix,discordapp.net
+
+# Reddit
+host-suffix,reddit.com
+host-suffix,redd.it
+host-suffix,redditmedia.com
+host-suffix,redditstatic.com
+
+# Snapchat
+host-suffix,snapchat.com
+host-suffix,sc-cdn.net
+
+# Pinterest
+host-suffix,pinterest.com
+host-suffix,pinimg.com
+
+# LinkedIn
+host-suffix,linkedin.com
+host-suffix,licdn.com
