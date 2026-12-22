@@ -1,77 +1,188 @@
+# ==================================================
+# 国内常用软件及网站扩展规则
+# 全部 DIRECT
+# ==================================================
 
-# QX-AI-Rules
-# China Mainland DIRECT
+# 微信 / QQ / 腾讯
+host-suffix, weixin.qq.com, direct
+host-suffix, wechat.com, direct
+host-suffix, weixin.com, direct
+host-suffix, qzone.qq.com, direct
+host-suffix, tenpay.com, direct
+host-suffix, weiyun.com, direct
+host-suffix, tencent.com, direct
+host-suffix, tencent-cloud.com, direct
 
-# Chinese search and portals
-host-suffix,baidu.com
-host-suffix,sogou.com
-host-suffix,so.com
-host-suffix,360.cn
-host-suffix,zhihu.com
-host-suffix,douban.com
-host-suffix,weibo.com
+# 百度 / 搜索 / 网盘
+host-suffix, baidu.com, direct
+host-suffix, bdstatic.com, direct
+host-suffix, bcebos.com, direct
+host-suffix, baidupcs.com, direct
+host-suffix, pan.baidu.com, direct
+host-suffix, hao123.com, direct
+host-suffix, aipage.com, direct
 
-# Tencent
-host-suffix,weixin.qq.com
-host-suffix,wechat.com
-host-suffix,qq.com
-host-suffix,qpic.cn
-host-suffix,qlogo.cn
-host-suffix,tenpay.com
-host-suffix,gtimg.com
-host-suffix,myqcloud.com
+# 阿里 / 淘宝 / 支付宝
+host-suffix, alibaba.com, direct
+host-suffix, alibabacloud.com, direct
+host-suffix, aliyun.com, direct
+host-suffix, alipay.com, direct
+host-suffix, taobao.com, direct
+host-suffix, tmall.com, direct
+host-suffix, 1688.com, direct
+host-suffix, aliapp.org, direct
+host-suffix, alicdn.com, direct
 
-# Alibaba
-host-suffix,taobao.com
-host-suffix,tmall.com
-host-suffix,alipay.com
-host-suffix,alibaba.com
-host-suffix,alicdn.com
-host-suffix,aliyun.com
-host-suffix,1688.com
+# 京东 / 拼多多 / 电商
+host-suffix, jd.com, direct
+host-suffix, 360buy.com, direct
+host-suffix, jdcloud.com, direct
+host-suffix, pinduoduo.com, direct
+host-suffix, yangkeduo.com, direct
+host-suffix, vip.com, direct
+host-suffix, dangdang.com, direct
+host-suffix, smzdm.com, direct
+host-suffix, dewu.com, direct
+host-suffix, poizon.com, direct
 
-# JD
-host-suffix,jd.com
-host-suffix,jd.hk
-host-suffix,360buyimg.com
-host-suffix,jcloud.com
+# 字节跳动 / 抖音 / 今日头条
+host-suffix, douyin.com, direct
+host-suffix, douyincdn.com, direct
+host-suffix, douyinpic.com, direct
+host-suffix, toutiao.com, direct
+host-suffix, ixigua.com, direct
+host-suffix, snssdk.com, direct
+host-suffix, bytedance.com, direct
+host-suffix, byteimg.com, direct
+host-suffix, pstatp.com, direct
 
-# Pinduoduo
-host-suffix,pinduoduo.com
-host-suffix,yangkeduo.com
+# 快手
+host-suffix, kuaishou.com, direct
+host-suffix, gifshow.com, direct
+host-suffix, ksapisrv.com, direct
+host-suffix, ks-cdn.com, direct
 
-# Xiaomi
-host-suffix,mi.com
-host-suffix,xiaomi.com
-host-suffix,miui.com
+# 外卖 / 本地生活
+host-suffix, meituan.com, direct
+host-suffix, dianping.com, direct
+host-suffix, ele.me, direct
+host-suffix, waimai.meituan.com, direct
+host-suffix, koubei.com, direct
 
-# ByteDance
-host-suffix,douyin.com
-host-suffix,iesdouyin.com
-host-suffix,bytedance.com
-host-suffix,snssdk.com
-host-suffix,toutiao.com
+# 地图 / 导航
+host-suffix, amap.com, direct
+host-suffix, autonavi.com, direct
+host-suffix, baidumap.com, direct
+host-suffix, map.baidu.com, direct
+host-suffix, lbs.amap.com, direct
 
-# Chinese video
-host-suffix,bilibili.com
-host-suffix,bilivideo.com
-host-suffix,youku.com
-host-suffix,iqiyi.com
-host-suffix,qiyi.com
-host-suffix,mgtv.com
-host-suffix,letv.com
+# 出行 / 旅游 / 交通
+host-suffix, 12306.cn, direct
+host-suffix, ctrip.com, direct
+host-suffix, qunar.com, direct
+host-suffix, fliggy.com, direct
+host-suffix, didi.cn, direct
+host-suffix, didichuxing.com, direct
+host-suffix, kuaidi100.com, direct
+host-suffix, sf-express.com, direct
+host-suffix, yto.net.cn, direct
+host-suffix, zto.com, direct
 
-# Shopping and services
-host-suffix,dewu.com
-host-suffix,meituan.com
-host-suffix,dianping.com
-host-suffix,ele.me
-host-suffix,suning.com
-host-suffix,gome.com.cn
+# 网易 / 音乐 / 邮箱
+host-suffix, 163.com, direct
+host-suffix, 126.com, direct
+host-suffix, 188.com, direct
+host-suffix, 126.net, direct
+host-suffix, music.163.com, direct
+host-suffix, netease.com, direct
+host-suffix, music.163.com, direct
+host-suffix, kuwo.cn, direct
+host-suffix, kugou.com, direct
 
-# Chinese payment
-host-suffix,unionpay.com
-host-suffix,95516.com
-host-suffix,icbc.com.cn
-host-suffix,ccb.com
-host-suffix,abchina.com
+# 视频 / 直播
+host-suffix, bilibili.com, direct
+host-suffix, bilibili.tv, direct
+host-suffix, hdslb.com, direct
+host-suffix, youku.com, direct
+host-suffix, ykimg.com, direct
+host-suffix, iqiyi.com, direct
+host-suffix, qiyi.com, direct
+host-suffix, mgtv.com, direct
+host-suffix, hunantv.com, direct
+host-suffix, v.qq.com, direct
+host-suffix, douyu.com, direct
+host-suffix, huya.com, direct
+host-suffix, acfun.cn, direct
+host-suffix, cctv.com, direct
+host-suffix, cntv.cn, direct
+
+# 社交 / 社区 / 内容
+host-suffix, zhihu.com, direct
+host-suffix, zhimg.com, direct
+host-suffix, xiaohongshu.com, direct
+host-suffix, xhscdn.com, direct
+host-suffix, weibo.com, direct
+host-suffix, weibocdn.com, direct
+host-suffix, tieba.baidu.com, direct
+host-suffix, douban.com, direct
+host-suffix, csdn.net, direct
+host-suffix, juejin.cn, direct
+host-suffix, gitee.com, direct
+host-suffix, oschina.net, direct
+
+# 手机厂商 / 设备服务
+host-suffix, mi.com, direct
+host-suffix, xiaomi.com, direct
+host-suffix, miui.com, direct
+host-suffix, huawei.com, direct
+host-suffix, huaweicloud.com, direct
+host-suffix, honor.com, direct
+host-suffix, oppo.com, direct
+host-suffix, coloros.com, direct
+host-suffix, vivo.com, direct
+host-suffix, iqoo.com, direct
+host-suffix, realme.com, direct
+host-suffix, oneplus.com, direct
+
+# 办公 / 文档 / 会议
+host-suffix, wps.cn, direct
+host-suffix, kingsoft.com, direct
+host-suffix, kdocs.cn, direct
+host-suffix, feishu.cn, direct
+host-suffix, feishu.com, direct
+host-suffix, larksuite.com, direct
+host-suffix, dingtalk.com, direct
+host-suffix, yuque.com, direct
+host-suffix, teambition.com, direct
+host-suffix, wemeet.com, direct
+host-suffix, xiaoe-tech.com, direct
+
+# 网盘 / 云服务
+host-suffix, lanzou.com, direct
+host-suffix, lanzoui.com, direct
+host-suffix, 189.cn, direct
+host-suffix, 139.com, direct
+host-suffix, 115.com, direct
+host-suffix, jianguoyun.com, direct
+host-suffix, aliyundrive.com, direct
+host-suffix, alipan.com, direct
+
+# 安全 / 浏览器 / 工具
+host-suffix, 360.cn, direct
+host-suffix, 360.com, direct
+host-suffix, qhimg.com, direct
+host-suffix, cheetahmobile.com, direct
+host-suffix, uc.cn, direct
+host-suffix, ucbrowser.com, direct
+host-suffix, quark.cn, direct
+host-suffix, mydrivers.com, direct
+
+# 新闻 / 门户
+host-suffix, people.com.cn, direct
+host-suffix, xinhuanet.com, direct
+host-suffix, chinanews.com.cn, direct
+host-suffix, thepaper.cn, direct
+host-suffix, yicai.com, direct
+host-suffix, ifeng.com, direct
+host-suffix, sina.com.cn, direct
+host-suffix, sohu.com, direct
