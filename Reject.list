@@ -1,0 +1,33 @@
+
+# QX-AI-Rules
+# Privacy and Tracking Block V1.0
+
+# Tracking
+host-suffix,google-analytics.com
+host-suffix,analytics.google.com
+host-suffix,googletagmanager.com
+host-suffix,segment.io
+host-suffix,amplitude.com
+host-suffix,mixpanel.com
+
+# Advertising
+host-suffix,doubleclick.net
+host-suffix,googlesyndication.com
+host-suffix,googleadservices.com
+host-suffix,adnxs.com
+host-suffix,adsrvr.org
+host-suffix,criteo.com
+host-suffix,taboola.com
+host-suffix,outbrain.com
+
+# Mobile tracking
+host-suffix,appsflyer.com
+host-suffix,adjust.com
+host-suffix,branch.io
+host-suffix,app-measurement.com
+
+# Telemetry
+host-suffix,bugsnag.com
+host-suffix,datadoghq.com
+host-suffix,newrelic.com
+host-suffix,sentry.io
