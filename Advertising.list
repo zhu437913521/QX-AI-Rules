@@ -1,0 +1,34 @@
+
+# QX-AI-Rules
+# Advertising Block V1.0
+
+# Google Ads
+host-suffix,doubleclick.net
+host-suffix,googlesyndication.com
+host-suffix,googleadservices.com
+host-suffix,adservice.google.com
+
+# Advertising Networks
+host-suffix,adnxs.com
+host-suffix,adsrvr.org
+host-suffix,advertising.com
+host-suffix,adform.net
+host-suffix,criteo.com
+host-suffix,criteo.net
+
+# Tracking
+host-suffix,scorecardresearch.com
+host-suffix,quantserve.com
+host-suffix,hotjar.com
+host-suffix,app-measurement.com
+
+# Mobile Advertising
+host-suffix,applovin.com
+host-suffix,unityads.unity3d.com
+host-suffix,ironsrc.com
+host-suffix,vungle.com
+
+# Analytics Advertising
+host-suffix,taboola.com
+host-suffix,outbrain.com
+host-suffix,mopub.com
