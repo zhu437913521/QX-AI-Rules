@@ -1,0 +1,51 @@
+
+# QX-AI-Rules
+# Video and Music Proxy V1.0
+
+# YouTube
+host-suffix,youtube.com
+host-suffix,youtube-nocookie.com
+host-suffix,googlevideo.com
+host-suffix,ytimg.com
+host-suffix,youtu.be
+
+# Netflix
+host-suffix,netflix.com
+host-suffix,nflxvideo.net
+host-suffix,nflximg.net
+host-suffix,nflxso.net
+
+# TikTok
+host-suffix,tiktok.com
+host-suffix,tiktokv.com
+host-suffix,tiktokcdn.com
+host-suffix,musical.ly
+
+# Spotify
+host-suffix,spotify.com
+host-suffix,scdn.co
+host-suffix,spotifycdn.com
+
+# Twitch
+host-suffix,twitch.tv
+host-suffix,ttvnw.net
+host-suffix,jtvnw.net
+
+# Disney+
+host-suffix,disneyplus.com
+host-suffix,bamgrid.com
+host-suffix,disney-plus.net
+
+# HBO
+host-suffix,max.com
+host-suffix,hbo.com
+
+# Amazon Prime Video
+host-suffix,primevideo.com
+host-suffix,amazonvideo.com
+
+# Other media
+host-suffix,soundcloud.com
+host-suffix,vimeo.com
+host-suffix,dailymotion.com
+host-suffix,deezer.com
