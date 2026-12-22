@@ -1,0 +1,24 @@
+
+# QX-AI-Rules
+# AI Smart Rules V1.0
+
+# OpenAI ChatGPT
+host-suffix,openai.com
+host-suffix,chatgpt.com
+host-suffix,oaistatic.com
+host-suffix,oaiusercontent.com
+
+# Claude
+host-suffix,claude.ai
+host-suffix,anthropic.com
+
+# Gemini
+host-suffix,gemini.google.com
+host-suffix,ai.google.dev
+host-suffix,deepmind.google
+
+# Perplexity
+host-suffix,perplexity.ai
+
+# Microsoft Copilot
+host-suffix,copilot.microsoft.com
